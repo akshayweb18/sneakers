@@ -1,0 +1,53 @@
+{
+  "bestseller": [
+    {
+      "id": 1,
+      "image": "https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/d/6/d61eea9Nike-FZ3863-018_1.jpg?tr=cm-pad_resize,w-500,h-500",
+      "title": "Nike C1TY",
+      "type": "Shoes",
+      "price": 8695
+    },
+    {
+      "id": 2,
+      "image": "https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/5/3/5324c8eNike-FN7304-001_1.jpg?tr=cm-pad_resize,w-500,h-500",
+      "title": "Nike Air Max Excee",
+      "type": "Men's shoes",
+      "price": 8695
+    },
+    {
+      "id": 3,
+      "image": "https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/5/3/5324c8eNike-CW2288-111_1.jpg?tr=cm-pad_resize,w-500,h-500",
+      "title": "Nike Air Force 1 '07",
+      "type": "Men's Shoes",
+      "price": 7495
+    },
+    {
+      "id": 4,
+      "image": "https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/5/3/5324c8eNike-FD2722-016_1.jpg?tr=cm-pad_resize,w-500,h-500",
+      "title": "Nike Pegasus 41",
+      "type": "Men's Road Running Shoes",
+      "price": 11895
+    },
+    {
+      "id": 5,
+      "image": "https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/5/3/5324c8eNike-FD6033-003_1.jpg?tr=cm-pad_resize,w-500,h-500",
+      "title": "Nike Quest 6",
+      "type": "Men's Road Running Shoes",
+      "price": 7095
+    },
+    {
+      "id": 6,
+      "image": "https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/5/3/5324c8eNike-FQ6858-108_1.jpg?tr=cm-pad_resize,w-500,h-500",
+      "title": "Nike Court Borough Low Premium",
+      "type": "Nike Court Borough Low Premium",
+      "price": 6295
+    },
+    {
+      "id": 7,
+      "image": "https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/5/3/5324c8eNike-FQ8249-104_1.jpg?tr=cm-pad_resize,w-500,h-500",
+      "title": "Nike Dunk Low Retro SE Leather/Suede",
+      "type": "Men's Shoes",
+      "price": 10795
+    }
+  ]
+}

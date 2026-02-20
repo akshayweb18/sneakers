@@ -1,0 +1,203 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "John Doe",
+      "email": "john@example.com"
+    },
+    {
+      "id": "2",
+      "name": "Jane Smith",
+      "email": "jane@example.com"
+    }
+  ],
+  "accounts": [
+    {
+      "id": "1",
+      "userId": 1,
+      "type": "savings",
+      "balance": 5000
+    },
+    {
+      "id": "2",
+      "userId": 2,
+      "type": "checking",
+      "balance": 3000
+    }
+  ],
+  "payments": [
+    {
+      "id": "1",
+      "userId": 1,
+      "amount": 100,
+      "method": "credit_card",
+      "status": "completed",
+      "date": "2026-02-10"
+    },
+    {
+      "id": "abd2",
+      "cardholderName": "Akshay Chaudhari",
+      "cardNumber": "8108 6450 9124 456",
+      "expiryDate": "02/25",
+      "cvv": "989"
+    },
+    {
+      "id": "d6cc",
+      "cardholderName": "Akshay Chaudhari",
+      "cardNumber": "8106 9879 9809 998",
+      "expiryDate": "01/28",
+      "cvv": "956"
+    },
+    {
+      "id": "f3d8",
+      "cardholderName": "Haresh",
+      "cardNumber": "2045 8094 1455 4589",
+      "expiryDate": "05/28",
+      "cvv": "989"
+    },
+    {
+      "id": "a96a",
+      "cardholderName": "",
+      "cardNumber": "",
+      "expiryDate": "",
+      "cvv": ""
+    },
+    {
+      "id": "a612",
+      "cardholderName": "",
+      "cardNumber": "",
+      "expiryDate": "",
+      "cvv": ""
+    },
+    {
+      "id": "414a",
+      "cardholderName": "",
+      "cardNumber": "",
+      "expiryDate": "",
+      "cvv": ""
+    },
+    {
+      "id": "aec6",
+      "cardholderName": "",
+      "cardNumber": "",
+      "expiryDate": "",
+      "cvv": ""
+    },
+    {
+      "id": "4198",
+      "cardholderName": "",
+      "cardNumber": "",
+      "expiryDate": "",
+      "cvv": ""
+    },
+    {
+      "id": "3a08",
+      "cardholderName": "",
+      "cardNumber": "",
+      "expiryDate": "",
+      "cvv": ""
+    },
+    {
+      "id": "5037",
+      "cardholderName": "",
+      "cardNumber": "",
+      "expiryDate": "",
+      "cvv": ""
+    },
+    {
+      "id": "c620",
+      "cardholderName": "",
+      "cardNumber": "",
+      "expiryDate": "",
+      "cvv": ""
+    },
+    {
+      "id": "899b",
+      "cardholderName": "",
+      "cardNumber": "",
+      "expiryDate": "",
+      "cvv": ""
+    },
+    {
+      "id": "62ee",
+      "cardholderName": "",
+      "cardNumber": "",
+      "expiryDate": "",
+      "cvv": ""
+    },
+    {
+      "id": "0196",
+      "cardholderName": "",
+      "cardNumber": "",
+      "expiryDate": "",
+      "cvv": ""
+    },
+    {
+      "id": "5a5d",
+      "cardholderName": "",
+      "cardNumber": "",
+      "expiryDate": "",
+      "cvv": ""
+    },
+    {
+      "id": "a068",
+      "cardholderName": "",
+      "cardNumber": "",
+      "expiryDate": "",
+      "cvv": ""
+    },
+    {
+      "id": "8d9c",
+      "cardholderName": "",
+      "cardNumber": "",
+      "expiryDate": "",
+      "cvv": ""
+    },
+    {
+      "id": "3762",
+      "cardholderName": "",
+      "cardNumber": "",
+      "expiryDate": "",
+      "cvv": ""
+    },
+    {
+      "id": "ee26",
+      "cardholderName": "",
+      "cardNumber": "",
+      "expiryDate": "",
+      "cvv": ""
+    },
+    {
+      "id": "0178",
+      "cardholderName": "",
+      "cardNumber": "",
+      "expiryDate": "",
+      "cvv": ""
+    },
+    {
+      "id": "1d85",
+      "cardholderName": "Mayur Chaudhari",
+      "cardNumber": "1234 4564 8089 5454",
+      "expiryDate": "02/29",
+      "cvv": "904"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "1",
+      "accountId": 1,
+      "type": "debit",
+      "amount": 100,
+      "date": "2026-02-10",
+      "description": "Payment to Ruixen"
+    },
+    {
+      "id": "2",
+      "accountId": 2,
+      "type": "credit",
+      "amount": 500,
+      "date": "2026-02-09",
+      "description": "Salary"
+    }
+  ]
+}

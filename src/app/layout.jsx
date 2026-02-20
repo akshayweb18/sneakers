@@ -1,5 +1,8 @@
 import { Geist, Geist_Mono } from "next/font/google";
+import { CartProvider } from "@/context/cartcontext";
 import "./globals.css";
+import { Sidebar } from "lucide-react";
+
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -22,7 +25,9 @@ export default function RootLayout({ children }) {
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        {children}
+       
+        <CartProvider>{children}</CartProvider>
+
       </body>
     </html>
   );
